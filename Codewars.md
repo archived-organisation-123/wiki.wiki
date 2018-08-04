@@ -19,4 +19,5 @@ A simple Kata that requires you to fix a small issue with the code to get it to 
  
 
 This kata introduces you to the use of switch statements.
+
 [Switch it Up](https://www.codewars.com/kata/5808dcb8f0ed42ae34000031) 
