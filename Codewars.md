@@ -20,6 +20,9 @@ If you have any issues working through any of these kata's or you are unsure abo
 
 [Multiplication](https://www.codewars.com/kata/50654ddff44f800200000004)
  
+ A Simple Kata where you complete the method that takes a boolean value and return a "Yes" string for true, or a "No" string for false.
+
+ [Convert boolean](https://www.codewars.com/kata/convert-boolean-values-to-strings-yes-or-no/train/)
 
  This kata introduces you to the use of switch statements.
 
