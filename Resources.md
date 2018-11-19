@@ -1,6 +1,6 @@
 # Resources
 
-If you went to or are currently in University studying a programming related degree then this github link will be good for a refresher but if you have no idea what computer science is and would like to learn a bit about it you can access a few links here to learn something and dont worry about doing through them all.
+If you went to or are currently in University studying a programming related degree then this github link will be good for a refresher but if you have no idea what computer science is and would like to learn a bit about it you can access a few links here to learn something and dont worry about getting through them all.
 [Computer Science](https://github.com/ossu/computer-science)
 
 #Description
